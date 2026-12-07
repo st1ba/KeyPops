@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "com.keypops.App",
+            "projectName": "keebstudio"
+        },
+        {
+            "type": "java",
+            "name": "Lancer KeyPops",
+            "request": "launch",
+            "mainClass": "com.keypops.App",
+            "projectName": "keypops"
+        }
+    ]
+}
